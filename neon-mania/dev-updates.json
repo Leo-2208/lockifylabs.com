@@ -1,7 +1,16 @@
 {
-  "contentVersion": 2,
+  "contentVersion": 3,
   "updatesUrl": "https://lockifylabs.com/neon-mania/updates/",
   "updates": [
+    {
+      "id": "ads-back",
+      "date": "Dec 2026",
+      "badge": "Good news",
+      "icon": "gift",
+      "title": "Ad rewards are back",
+      "body": "Google has finished reviewing our ad account, so ads are switched back on in Neon Mania. That means the optional \"watch an ad\" rewards work again: tap one of those buttons to get free items. You don't need to update or change anything, as it happens by itself. Thank you for your patience, and for playing!",
+      "link": "https://lockifylabs.com/neon-mania/updates/"
+    },
     {
       "id": "ads-paused-launch",
       "date": "Nov 2026",
