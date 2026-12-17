@@ -10,6 +10,7 @@ The Lockify Labs studio site, served by GitHub Pages at https://lockifylabs.com 
 | `/neon-mania/updates/` | News page, rendered from `dev-updates.json` |
 | `/neon-mania/dev-updates.json` | The feed the game's Lockify Labs screen reads (`AppLinks.DEV_UPDATES_URL`) |
 | `/press/` | Press kit: facts, blurbs, logos, icons |
+| `/distribution-tool/privacy/` | The in-house Distribution Tool's policy (the URL for its Meta app); not linked from `/privacy/` |
 | `/privacy/` | Links to every app's policy |
 | `/app-ads.txt` | AdMob publisher line (must stay at the domain root) |
 
