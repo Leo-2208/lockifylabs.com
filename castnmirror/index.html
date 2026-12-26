@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CastNMirror — Show your phone on any TV or computer</title>
+  <meta name="description" content="CastNMirror shows your Android phone's screen and sound on any TV, PC or laptop with a web browser. Type the code from the app here.">
+  <meta name="theme-color" content="#F6F4FF">
+  <link rel="canonical" href="https://lockifylabs.com/castnmirror/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lockify Labs">
+  <meta property="og:title" content="CastNMirror — Show your phone on any TV or computer">
+  <meta property="og:description" content="Your Android phone's screen and sound in any web browser on the same Wi-Fi.">
+  <meta property="og:url" content="https://lockifylabs.com/castnmirror/">
+  <meta property="og:image" content="https://lockifylabs.com/assets/brand/lockify-labs-logo.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/castnmirror-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/castnmirror.css">
+</head>
+<body class="cnm">
+<a class="skip" href="#main" id="skip">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="Lockify Labs home"><img src="/assets/brand/lockify-labs-logo-tight.svg" alt="Lockify Labs" width="111" height="30"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#main" id="navShow">Show my phone</a></li>
+      <li><a href="#about" id="navHow">How it works</a></li>
+      <li><a href="#more" id="navMore">More apps</a></li>
+      <li><a class="nav-cta" href="/">Lockify Labs</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="cast" id="main">
+  <h1 id="title"></h1>
+  <p class="cast-lead" id="lead"></p>
+  <form id="form" autocomplete="off">
+    <input id="code" inputmode="numeric" autofocus aria-labelledby="lead">
+    <p class="cast-error" id="error" role="alert"></p>
+    <button class="cast-go" id="go" type="submit"></button>
+  </form>
+  <p class="cast-note" id="privacy"></p>
+</main>
+<section class="about" aria-labelledby="about">
+  <h2 id="about"></h2>
+  <p id="aboutText"></p>
+  <ol class="steps">
+    <li id="step1"></li>
+    <li id="step2"></li>
+    <li id="step3"></li>
+  </ol>
+  <span class="chip" id="soon"></span>
+</section>
+<section class="more" aria-labelledby="more">
+  <h2 id="more"></h2>
+  <div class="more-list">
+    <a class="app" href="https://play.google.com/store/apps/details?id=com.leo.lockify&amp;referrer=utm_source%3Dcastnmirror" rel="noopener">
+      <img src="/assets/img/lockify-icon.png" alt=""><span><strong>Lockify</strong><span id="lockify"></span></span>
+    </a>
+    <a class="app" href="https://play.google.com/store/apps/details?id=com.lockifylabs.neonmania&amp;referrer=utm_source%3Dcastnmirror" rel="noopener">
+      <img src="/assets/img/neon-mania-icon.png" alt=""><span><strong>Neon Mania</strong><span id="neon"></span></span>
+    </a>
+  </div>
+</section>
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid" style="padding-top:0">
+      <div class="footer-brand">
+        <img src="/assets/brand/lockify-labs-logo-tight.svg" alt="Lockify Labs" width="125" height="34">
+        <p id="footBrand">CastNMirror is made by Lockify Labs, an independent studio making calm, clutter-free apps and games.</p>
+      </div>
+      <div><h4>CastNMirror</h4><ul><li><a href="#main" id="footShow">Show my phone</a></li><li><a href="#about" id="footHow">How it works</a></li><li><a href="/castnmirror/updates/" id="footNews">News</a></li><li><a href="/castnmirror/privacy/" id="footPrivacy">Privacy policy</a></li></ul></div>
+      <div><h4 id="footStudio">Studio</h4><ul><li><a href="/">Lockify Labs</a></li><li><a href="https://getlockifyapp.com" rel="noopener">Lockify</a></li><li><a href="/neon-mania/">Neon Mania</a></li></ul></div>
+      <div><h4 id="footHelp">Help</h4><ul><li><a href="mailto:support@lockifylabs.com">support@lockifylabs.com</a></li><li><a href="mailto:contact@lockifylabs.com">contact@lockifylabs.com</a></li></ul></div>
+    </div>
+    <div class="footer-base"><span>© <span data-year>2026</span> Lockify Labs</span><span id="footPlay">Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  // Words in CastNMirror's five languages; the browser's language picks one.
+  // Lockify's line says only what its code backs (the studio's claims rule).
+  var WORDS = {
+    en: { title: "Show your phone here", lead: "Type the code shown in the CastNMirror app.", go: "Show my phone",
+      bad: "That code isn't right. Check the code on your phone.", privacy: "The code is read on this page only. Your phone and this screen need to be on the same Wi-Fi.",
+      more: "More from Lockify Labs", lockify: "Hide photos and files in an encrypted vault. No ads, no trackers, no sign-up.", neon: "A calm puzzle game about light.", about: "What is CastNMirror?", aboutText: "An Android app that shows your phone's screen and sound on any TV, PC or laptop with a web browser. Nothing to install on the big screen. The first 10 minutes are free; after that, a short ad gives you 10 more.", step1: "Open CastNMirror on your phone and tap Start mirroring.", step2: "On the TV or computer, open lockifylabs.com/castnmirror.", step3: "Type the code from your phone. Your screen appears.", soon: "Coming soon to Google Play", skip: "Skip to content", navShow: "Show my phone", navHow: "How it works", navMore: "More apps", footBrand: "CastNMirror is made by Lockify Labs, an independent studio making calm, clutter-free apps and games.", footStudio: "Studio", footHelp: "Help", footPlay: "Google Play and the Google Play logo are trademarks of Google LLC.", footNews: "News", footPrivacy: "Privacy policy" },
+    es: { title: "Muestra tu teléfono aquí", lead: "Escribe el código que aparece en la app CastNMirror.", go: "Mostrar mi teléfono",
+      bad: "Ese código no es correcto. Revisa el código en tu teléfono.", privacy: "El código solo se lee en esta página. Tu teléfono y esta pantalla deben estar en la misma red Wi-Fi.",
+      more: "Más de Lockify Labs", lockify: "Oculta fotos y archivos en una bóveda cifrada. Sin anuncios, sin rastreadores, sin registro.", neon: "Un juego de puzles tranquilo sobre la luz.", about: "¿Qué es CastNMirror?", aboutText: "Una app para Android que muestra la pantalla y el sonido de tu teléfono en cualquier TV, PC o portátil con navegador web. No hay que instalar nada en la pantalla grande. Los primeros 10 minutos son gratis; después, un anuncio corto te da 10 más.", step1: "Abre CastNMirror en tu teléfono y toca Empezar a duplicar.", step2: "En la TV u ordenador, abre lockifylabs.com/castnmirror.", step3: "Escribe el código de tu teléfono. Aparece tu pantalla.", soon: "Muy pronto en Google Play", skip: "Ir al contenido", navShow: "Mostrar mi teléfono", navHow: "Cómo funciona", navMore: "Más apps", footBrand: "CastNMirror es de Lockify Labs, un estudio independiente que crea apps y juegos tranquilos y sin distracciones.", footStudio: "Estudio", footHelp: "Ayuda", footPlay: "Google Play y el logotipo de Google Play son marcas de Google LLC.", footNews: "Noticias", footPrivacy: "Política de privacidad" },
+    pt: { title: "Mostre seu celular aqui", lead: "Digite o código que aparece no app CastNMirror.", go: "Mostrar meu celular",
+      bad: "Esse código não está certo. Confira o código no celular.", privacy: "O código é lido só nesta página. O celular e esta tela precisam estar no mesmo Wi-Fi.",
+      more: "Mais da Lockify Labs", lockify: "Esconda fotos e arquivos em um cofre criptografado. Sem anúncios, sem rastreadores, sem cadastro.", neon: "Um jogo de quebra-cabeça tranquilo sobre a luz.", about: "O que é o CastNMirror?", aboutText: "Um app para Android que mostra a tela e o som do celular em qualquer TV, PC ou notebook com navegador. Nada para instalar na tela grande. Os primeiros 10 minutos são grátis; depois, um anúncio curto dá mais 10.", step1: "Abra o CastNMirror no celular e toque em Começar a espelhar.", step2: "Na TV ou no computador, abra lockifylabs.com/castnmirror.", step3: "Digite o código do celular. Sua tela aparece.", soon: "Em breve no Google Play", skip: "Pular para o conteúdo", navShow: "Mostrar meu celular", navHow: "Como funciona", navMore: "Mais apps", footBrand: "O CastNMirror é da Lockify Labs, um estúdio independente que cria apps e jogos tranquilos e sem bagunça.", footStudio: "Estúdio", footHelp: "Ajuda", footPlay: "Google Play e o logotipo do Google Play são marcas da Google LLC.", footNews: "Novidades", footPrivacy: "Política de privacidade" },
+    fr: { title: "Affichez votre téléphone ici", lead: "Saisissez le code affiché dans l'app CastNMirror.", go: "Afficher mon téléphone",
+      bad: "Ce code n'est pas correct. Vérifiez le code sur votre téléphone.", privacy: "Le code est lu sur cette page uniquement. Votre téléphone et cet écran doivent être sur le même Wi-Fi.",
+      more: "Plus de Lockify Labs", lockify: "Cachez photos et fichiers dans un coffre chiffré. Sans pub, sans traceurs, sans inscription.", neon: "Un jeu de réflexion apaisant sur la lumière.", about: "Qu'est-ce que CastNMirror ?", aboutText: "Une app Android qui affiche l'écran et le son de votre téléphone sur n'importe quelle TV, PC ou ordinateur portable avec un navigateur. Rien à installer sur le grand écran. Les 10 premières minutes sont gratuites ; ensuite, une courte pub vous en donne 10 de plus.", step1: "Ouvrez CastNMirror sur votre téléphone et appuyez sur Lancer la duplication.", step2: "Sur la TV ou l'ordinateur, ouvrez lockifylabs.com/castnmirror.", step3: "Saisissez le code de votre téléphone. Votre écran apparaît.", soon: "Bientôt sur Google Play", skip: "Aller au contenu", navShow: "Afficher mon téléphone", navHow: "Comment ça marche", navMore: "Plus d\'apps", footBrand: "CastNMirror est fait par Lockify Labs, un studio indépendant qui crée des apps et des jeux calmes et épurés.", footStudio: "Studio", footHelp: "Aide", footPlay: "Google Play et le logo Google Play sont des marques de Google LLC.", footNews: "Actualités", footPrivacy: "Politique de confidentialité" },
+    de: { title: "Zeig dein Handy hier", lead: "Gib den Code aus der CastNMirror-App ein.", go: "Mein Handy zeigen",
+      bad: "Dieser Code stimmt nicht. Prüfe den Code auf deinem Handy.", privacy: "Der Code wird nur auf dieser Seite gelesen. Dein Handy und dieser Bildschirm müssen im selben WLAN sein.",
+      more: "Mehr von Lockify Labs", lockify: "Versteck Fotos und Dateien in einem verschlüsselten Tresor. Ohne Werbung, ohne Tracker, ohne Anmeldung.", neon: "Ein ruhiges Rätselspiel mit Licht.", about: "Was ist CastNMirror?", aboutText: "Eine Android-App, die Bildschirm und Ton deines Handys auf jedem Fernseher, PC oder Laptop mit Webbrowser zeigt. Auf dem großen Bildschirm musst du nichts installieren. Die ersten 10 Minuten sind kostenlos; danach bringt dir eine kurze Werbung 10 weitere.", step1: "Öffne CastNMirror auf deinem Handy und tippe auf Spiegeln starten.", step2: "Öffne auf dem Fernseher oder Computer lockifylabs.com/castnmirror.", step3: "Gib den Code von deinem Handy ein. Dein Bildschirm erscheint.", soon: "Bald bei Google Play", skip: "Zum Inhalt springen", navShow: "Mein Handy zeigen", navHow: "So funktioniert es", navMore: "Mehr Apps", footBrand: "CastNMirror kommt von Lockify Labs, einem unabhängigen Studio für ruhige, aufgeräumte Apps und Spiele.", footStudio: "Studio", footHelp: "Hilfe", footPlay: "Google Play und das Google Play-Logo sind Marken von Google LLC.", footNews: "Neuigkeiten", footPrivacy: "Datenschutzerklärung" }
+  };
+  var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").slice(0, 2).toLowerCase();
+  var W = WORDS[lang] || WORDS.en;
+  document.documentElement.lang = WORDS[lang] ? lang : "en";
+  ["title", "lead", "go", "privacy", "about", "aboutText", "step1", "step2", "step3", "soon", "more", "lockify", "neon", "skip", "navShow", "navHow", "navMore", "footBrand", "footStudio", "footHelp", "footPlay", "footNews", "footPrivacy"].forEach(function (id) {
+    document.getElementById(id).textContent = W[id];
+  });
+  document.getElementById("footShow").textContent = W.navShow;
+  document.getElementById("footHow").textContent = W.navHow;
+
+  /* The same rules as ShortCode.decode in the app (shared/.../link/ShortCode.kt); test-decode.mjs
+     checks they agree. Returns "http://host:port/code" or null. */
+  function decode(typed) {
+    if (/[^0-9 \-]/.test(typed)) return null;
+    var d = typed.replace(/[^0-9]/g, "");
+    function n(a, b) { return parseInt(d.substring(a, b), 10); }
+    var host, port, code, base = 8080;
+    if (d.length === 8 && (d[0] === "0" || d[0] === "1")) { host = "192.168." + d[0] + "." + n(1, 4); port = base; code = d.substring(4); }
+    else if (d.length === 12 && d[0] === "2") { host = "192.168." + n(1, 4) + "." + n(4, 7); port = base + n(7, 8); code = d.substring(8); }
+    else if (d.length === 15 && d[0] === "3") { host = "10." + n(1, 4) + "." + n(4, 7) + "." + n(7, 10); port = base + n(10, 11); code = d.substring(11); }
+    else if (d.length === 14 && d[0] === "4") { host = "172." + (16 + n(1, 3)) + "." + n(3, 6) + "." + n(6, 9); port = base + n(9, 10); code = d.substring(10); }
+    else return null;
+    var parts = host.split(".").map(Number);
+    if (parts.some(function (v) { return v > 255; })) return null;
+    if (parts[0] === 172 && (parts[1] < 16 || parts[1] > 31)) return null;
+    return "http://" + host + ":" + port + "/" + code;
+  }
+  if (typeof module !== "undefined") { module.exports = decode; return; }
+
+  var input = document.getElementById("code");
+  var error = document.getElementById("error");
+  input.addEventListener("input", function () {
+    var d = input.value.replace(/[^0-9]/g, "").slice(0, 15);
+    input.value = d.replace(/(\d{4})(?=\d)/g, "$1 ");
+    error.textContent = "";
+  });
+  function go() {
+    var url = decode(input.value);
+    if (!url) { error.textContent = W.bad; input.focus(); return; }
+    location.href = url;
+  }
+  document.getElementById("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    go();
+  });
+  // From the phone's QR code: lockifylabs.com/castnmirror/#01059771. What follows # never leaves
+  // this browser, so the code stays as private as typing it (CastNMirror's D16).
+  var fromQr = location.hash.replace(/^#/, "").replace(/[^0-9]/g, "");
+  if (fromQr) {
+    input.value = fromQr.replace(/(\d{4})(?=\d)/g, "$1 ");
+    go();
+  }
+})();
+</script>
+</body>
+</html>

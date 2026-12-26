@@ -1,0 +1,50 @@
+/* CastNMirror's look: royal blue to purple (its D17), on top of site.css, as Neon Mania's file does.
+   The same values as the app's Theme.kt and its viewer page. The code box comes first (its D15):
+   a TV opening this page wants only that. Readable from a sofa: big type, one field. */
+
+.cnm {
+  background: #F6F4FF;
+  --cnm-royal: #3B4FE0; --cnm-violet: #7C3AED; --cnm-indigo: #1E1B4B;
+  --cnm-lavender: #ECE8FF; --cnm-night: #120E36;
+  --card: #FFFFFF; --line: rgba(59, 79, 224, 0.14); --line-2: rgba(59, 79, 224, 0.3);
+  --cnm-grad: linear-gradient(90deg, #4F6BFF, #A855F7);
+}
+.cnm .nav { background: color-mix(in srgb, #F6F4FF 82%, transparent); }
+.cnm .nav-links .nav-cta { background: var(--cnm-grad); color: #fff; }
+.cnm .nav-links .nav-cta:hover { background: linear-gradient(90deg, var(--cnm-royal), var(--cnm-violet)); color: #fff; }
+.cnm .nav-links a:hover, .cnm .nav-links a[aria-current] { background: var(--cnm-lavender); }
+@media (max-width: 760px) { .cnm .nav-links { background: #F6F4FF; } }
+.cnm .footer { background: var(--cnm-night); }
+.cast { position: relative; isolation: isolate; }
+.cast::before { content: ''; position: absolute; inset: -40px 0 0; z-index: -1;
+  background: radial-gradient(60% 70% at 50% 35%, rgba(124, 58, 237, 0.14), rgba(59, 79, 224, 0.08) 45%, transparent 75%); }
+
+.cast { max-width: 820px; margin: 0 auto; padding: clamp(28px, 6vmin, 72px) var(--gutter) 48px; text-align: center; }
+.cast h1 { font-family: var(--font-display); font-weight: 750; font-size: clamp(30px, 5.4vmin, 60px); letter-spacing: -0.02em; margin: 0 0 1.2vmin; color: var(--cnm-indigo); }
+.cast-lead { font-size: clamp(18px, 2.6vmin, 28px); color: var(--ink-2); margin: 0 0 4vmin; }
+.cast form { display: flex; flex-direction: column; align-items: center; gap: 2.4vmin; }
+.cast input { font-family: var(--font-mono); font-size: clamp(34px, 7vmin, 76px); letter-spacing: .1em; text-align: center;
+  width: min(100%, 11.5ch); padding: 1.6vmin 2.4vmin; border-radius: 18px; border: 3px solid var(--cnm-royal);
+  background: var(--card); color: var(--cnm-violet); }
+.cast input:focus { outline: 4px solid var(--accent); outline-offset: 3px; }
+.cast-go { font-family: var(--font-display); font-size: clamp(20px, 3vmin, 32px); font-weight: 700; color: #fff;
+  background: var(--cnm-grad); border: 0; border-radius: 999px; padding: 1.8vmin 6vmin; cursor: pointer; }
+.cast-go:focus-visible { outline: 4px solid var(--accent); outline-offset: 3px; }
+.cast-error { color: #B42318; min-height: 1.4em; margin: 0; font-size: clamp(16px, 2.2vmin, 24px); }
+.cast-note { color: var(--ink-3); font-size: clamp(14px, 1.9vmin, 20px); margin: 3vmin 0 0; }
+.about { max-width: 820px; margin: 0 auto; padding: 8px var(--gutter) 40px; text-align: center; }
+.about h2 { font-family: var(--font-display); font-weight: 750; font-size: clamp(24px, 3.4vmin, 38px); margin: 0 0 10px; color: var(--cnm-indigo); }
+.about p { color: var(--ink-2); font-size: clamp(17px, 2.2vmin, 22px); line-height: 1.5; margin: 0 auto 22px; max-width: 60ch; }
+.steps { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); counter-reset: step; }
+.steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; text-align: left; color: var(--cnm-indigo); font-size: 16px; line-height: 1.4; }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--cnm-grad); color: #fff; font-family: var(--font-display); font-weight: 700; margin-bottom: 8px; }
+.chip { display: inline-block; font-family: var(--font-mono); font-size: 14px; color: var(--cnm-royal); border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px; }
+.more { max-width: 820px; margin: 0 auto; padding: 0 var(--gutter) 56px; }
+.more h2 { font-family: var(--font-display); font-size: clamp(18px, 2.4vmin, 26px); color: var(--ink-2); text-align: center; margin: 0 0 16px; font-weight: 650; }
+.more-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.more a.app { display: flex; gap: 14px; align-items: center; text-align: left; padding: 16px; border-radius: 18px;
+  background: var(--card); border: 1px solid var(--line); color: var(--cnm-indigo); text-decoration: none; }
+.more a.app:hover, .more a.app:focus-visible { border-color: var(--line-2); outline: none; box-shadow: 0 0 0 3px var(--accent); }
+.more img { width: 56px; height: 56px; border-radius: 14px; flex: none; }
+.more strong { display: block; font-family: var(--font-display); font-size: 19px; }
+.more span { display: block; color: var(--ink-2); font-size: 15px; line-height: 1.35; }
