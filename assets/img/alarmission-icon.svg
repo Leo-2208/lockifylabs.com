@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- A placeholder until Alarmission has its own icon: an alarm clock in front of a rising sun. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A1F5C"/>
+      <stop offset="0.62" stop-color="#E0534A"/>
+      <stop offset="1" stop-color="#FFB547"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="470" r="150" fill="#FFD27A" opacity="0.55"/>
+  <g fill="#FFF6EE">
+    <path d="M118 176a62 62 0 0 1 96-58l-82 82a62 62 0 0 1-14-24z"/>
+    <path d="M394 176a62 62 0 0 0-96-58l82 82a62 62 0 0 0 14-24z"/>
+    <rect x="166" y="382" width="26" height="54" rx="13" transform="rotate(30 179 409)"/>
+    <rect x="320" y="382" width="26" height="54" rx="13" transform="rotate(-30 333 409)"/>
+  </g>
+  <circle cx="256" cy="272" r="138" fill="#FFF6EE"/>
+  <circle cx="256" cy="272" r="112" fill="none" stroke="#2A1F5C" stroke-opacity="0.12" stroke-width="10"/>
+  <g stroke="#2A1F5C" stroke-width="22" stroke-linecap="round">
+    <path d="M256 272V196"/>
+    <path d="M256 272l-48 52"/>
+  </g>
+  <circle cx="256" cy="272" r="16" fill="#E0534A"/>
+</svg>

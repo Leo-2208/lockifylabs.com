@@ -1,0 +1,25 @@
+{
+  "contentVersion": 1,
+  "updatesUrl": "https://lockifylabs.com/alarmission/updates/",
+  "minVersionCode": 0,
+  "updates": [
+    {
+      "id": "debug-test",
+      "date": "Dec 2026",
+      "badge": "Test",
+      "icon": "star",
+      "title": "Debug feed",
+      "body": "Debug builds read this file, so a change can be tried before it reaches users. Copy a post to dev-updates.json once it looks right.",
+      "link": "https://lockifylabs.com/alarmission/updates/"
+    },
+    {
+      "id": "welcome",
+      "date": "Dec 2026",
+      "badge": "Hello",
+      "icon": "star",
+      "title": "Welcome to Alarmission",
+      "body": "Thank you for trying Alarmission! Fixes, new features and tips will be announced here first. Found a bug or have an idea? Write to support@lockifylabs.com.",
+      "link": "https://lockifylabs.com/alarmission/updates/"
+    }
+  ]
+}

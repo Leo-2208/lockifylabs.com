@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alarmission — The alarm you can't sleep through</title>
+  <meta name="description" content="Alarmission is a loud alarm clock for heavy sleepers. Switch it off with a mission: sums, a memory pattern or a shake. Every mission is free. Coming soon to Google Play.">
+  <meta name="theme-color" content="#FFF6EE">
+  <link rel="canonical" href="https://lockifylabs.com/alarmission/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lockify Labs">
+  <meta property="og:title" content="Alarmission — The alarm you can't sleep through">
+  <meta property="og:description" content="A loud alarm clock for heavy sleepers. Switch it off with a mission. Every mission is free.">
+  <meta property="og:url" content="https://lockifylabs.com/alarmission/">
+  <meta property="og:image" content="https://lockifylabs.com/assets/brand/lockify-labs-logo.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/alarmission-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/alarmission.css">
+</head>
+<body class="am">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="Lockify Labs home"><img src="/assets/brand/lockify-labs-logo-tight.svg" alt="Lockify Labs" width="111" height="30"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#missions">Missions</a></li>
+      <li><a href="#rings">Reliability</a></li>
+      <li><a href="/alarmission/updates/">News</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a class="nav-cta" href="/">Lockify Labs</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="am-hero">
+    <div class="wrap am-hero-grid">
+      <div>
+        <span class="eyebrow reveal">A Lockify Labs app · Coming soon</span>
+        <h1 class="reveal d1">The alarm you can't <span class="serif">sleep through.</span></h1>
+        <p class="lede reveal d2">Alarmission is a loud alarm clock for heavy sleepers. To switch it off, you do a mission: a few sums, a pattern to repeat, or a good shake of the phone. A few minutes later it checks you're still awake. Every mission is free.</p>
+        <div class="am-actions reveal d3">
+          <span class="am-chip">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.37.21.8.22 1.17.02l13.12-7.56-2.9-2.9-11.39 10.44zM20.07 10.3 17.35 8.74l-3.24 3.24 3.24 3.24 2.74-1.58c.78-.45.78-1.89-.02-2.34zM1.01.76C.99.84.98.93.98 1.02v21.96c0 .09.01.18.03.26l12.14-11.11L1.01.76zm15.27 8.28L3.35.47C2.98.27 2.57.29 2.2.5l11.39 10.43 2.69-2.69z"/></svg>
+            Coming soon to Google Play
+          </span>
+          <a class="arrow-link" href="/alarmission/updates/">Follow the news
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="demo ringing" id="demo" aria-labelledby="demo-title">
+          <div class="demo-time">7:00</div>
+          <div class="demo-label" id="demo-title">Wake up · Try a mission</div>
+          <svg class="demo-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          <div class="demo-play">
+            <p class="demo-task" id="demo-task" aria-live="polite">Solve 3 sums to stop the alarm</p>
+            <div class="demo-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="demo-sum">
+              <div class="demo-q" id="demo-q">7 + 5</div>
+              <div class="demo-a" id="demo-a" aria-live="polite"></div>
+            </div>
+            <div class="keys" id="keys">
+              <button type="button">1</button><button type="button">2</button><button type="button">3</button>
+              <button type="button">4</button><button type="button">5</button><button type="button">6</button>
+              <button type="button">7</button><button type="button">8</button><button type="button">9</button>
+              <button type="button" data-key="del" aria-label="Delete">⌫</button><button type="button">0</button>
+              <button type="button" class="ok" data-key="ok">OK</button>
+            </div>
+          </div>
+          <div class="demo-done" aria-live="polite">
+            <strong>Good morning.</strong>
+            <span>Alarm off. In the app, an "Are you awake?" check would come next.</span><br>
+            <button type="button" class="demo-again" id="demo-again">Try it again</button>
+          </div>
+        </div>
+        <p class="demo-note">A silent taste of the maths mission. The real one rings until you finish.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="missions" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">Three missions, all free</span>
+        <h2 class="am-title reveal d1">Snoozing in your sleep stops here.</h2>
+        <p class="lede reveal d2">Each alarm gets one mission. It has to be done before the ringing stops, so your brain is awake by the time your thumb is.</p>
+      </div>
+      <div class="am-cards">
+        <article class="am-card reveal">
+          <div class="am-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 7h6M8 4v6M14 7h5M5 17h6M14 15h5M14 19h5"/></svg></div>
+          <h3>Maths</h3>
+          <p>A few sums to solve. Pick from three levels, and how many it takes.</p>
+        </article>
+        <article class="am-card reveal d1">
+          <div class="am-icon"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2" opacity=".35"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2" opacity=".35"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></div>
+          <h3>Memory</h3>
+          <p>Watch a pattern light up, then tap it back. Miss it and you watch again.</p>
+        </article>
+        <article class="am-card reveal d2">
+          <div class="am-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="8" height="18" rx="2"/><path d="M4 8c-1 2.5-1 5.5 0 8M20 8c1 2.5 1 5.5 0 8"/></svg></div>
+          <h3>Shake</h3>
+          <p>Shake the phone until the counter runs out. You choose how many shakes.</p>
+        </article>
+        <article class="am-card awake reveal d3">
+          <div class="am-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Are you awake?</h3>
+          <p>Turn it on for any alarm: a few minutes after the mission, tap the notification within a minute, or it rings again.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rings" style="padding-top:0">
+    <div class="wrap rings">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow reveal">It rings. Every time.</span>
+        <h2 class="am-title reveal d1">One missed alarm is one too many.</h2>
+        <p class="lede reveal d2">Phones try hard to save battery, and some stop alarm apps to do it. Alarmission is built around ringing on time, then everything else.</p>
+      </div>
+      <ul class="checks">
+        <li class="reveal"><span><strong>Exact alarms</strong><span>Set to the minute with Android's alarm clock, not a timer that drifts.</span></span></li>
+        <li class="reveal d1"><span><strong>Over the lock screen</strong><span>The alarm fills the screen, even when the phone is locked.</span></span></li>
+        <li class="reveal d1"><span><strong>Set again by itself</strong><span>After a restart, a time-zone change or an app update.</span></span></li>
+        <li class="reveal d2"><span><strong>A warning when it can't be heard</strong><span>If your alarm volume is turned off, the app tells you.</span></span></li>
+        <li class="reveal d2"><span><strong>A battery checklist for your phone</strong><span>Samsung, Xiaomi, Oppo, Vivo, Realme, OnePlus and others each hide the setting somewhere else; the app opens the right one.</span></span></li>
+        <li class="reveal d3"><span><strong>Test it in 1 minute</strong><span>One button sets a test alarm, so you know it works before you trust it overnight.</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="fair">
+        <span class="eyebrow reveal">Free, and fair about it</span>
+        <h2 class="am-title reveal d1" style="margin-top:14px">Nothing stands between you and switching it off.</h2>
+        <div class="fair-grid">
+          <div class="reveal"><strong>Every mission is free</strong><p>No mission is locked behind a subscription.</p></div>
+          <div class="reveal d1"><strong>Never an ad at the alarm</strong><p>No ad while it rings, and none between you and stopping it. A small banner sits on the alarm list and settings.</p></div>
+          <div class="reveal d2"><strong>One-time Premium</strong><p>Removes the ads and adds more sounds and looks. Paid once, no subscription.</p></div>
+          <div class="reveal d3"><strong>No account</strong><p>No sign-up, no email. Your alarms stay on your phone.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">FAQ</span>
+        <h2 class="am-title reveal d1">Questions, answered.</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal"><summary>When can I get it?</summary><p>Alarmission is being built now and comes to Google Play for Android first. The <a href="/alarmission/updates/" style="text-decoration:underline">news page</a> will say the day it's out.</p></details>
+        <details class="reveal"><summary>What if I can't do sums half asleep?</summary><p>Pick the easy level, fewer sums, or a different mission. The point is to wake you, not to set an exam.</p></details>
+        <details class="reveal"><summary>Why does it ask about my battery settings?</summary><p>Some phones close apps in the background to save battery, which can stop an alarm. The first-run checklist opens the setting for your phone's maker so you can let Alarmission run. It doesn't change anything on its own.</p></details>
+        <details class="reveal"><summary>Does it cost anything?</summary><p>No. The app and every mission are free, with a few ads away from the alarm itself. Premium, a one-time purchase, removes the ads and adds sounds and looks.</p></details>
+        <details class="reveal"><summary>Which languages?</summary><p>English, Spanish, Portuguese (Brazil), French, German, Japanese, Turkish, Arabic and Korean.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="eyebrow" style="margin-bottom:18px">More from Lockify Labs</h2>
+      <div class="more-list">
+        <a class="app" href="https://play.google.com/store/apps/details?id=com.leo.lockify&amp;referrer=utm_source%3Dalarmission" rel="noopener">
+          <img src="/assets/img/lockify-icon.png" alt=""><span><strong>Lockify</strong><span>Hide photos and files in an encrypted vault. No ads, no trackers, no sign-up.</span></span>
+        </a>
+        <a class="app" href="https://play.google.com/store/apps/details?id=com.lockifylabs.neonmania&amp;referrer=utm_source%3Dalarmission" rel="noopener">
+          <img src="/assets/img/neon-mania-icon.png" alt=""><span><strong>Neon Mania</strong><span>A calm puzzle game about light.</span></span>
+        </a>
+        <a class="app" href="/castnmirror/">
+          <img src="/assets/img/castnmirror-icon.svg" alt=""><span><strong>CastNMirror</strong><span>Show your phone's screen and sound on any TV or computer.</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid" style="padding-top:0">
+      <div class="footer-brand">
+        <img src="/assets/brand/lockify-labs-logo-tight.svg" alt="Lockify Labs" width="125" height="34">
+        <p>Alarmission is made by Lockify Labs, an independent studio making calm, clutter-free apps and games.</p>
+      </div>
+      <div><h4>Alarmission</h4><ul><li><a href="#missions">Missions</a></li><li><a href="#rings">Reliability</a></li><li><a href="/alarmission/updates/">News</a></li><li><a href="/alarmission/privacy/">Privacy policy</a></li></ul></div>
+      <div><h4>Studio</h4><ul><li><a href="/">Lockify Labs</a></li><li><a href="https://getlockifyapp.com" rel="noopener">Lockify</a></li><li><a href="/neon-mania/">Neon Mania</a></li><li><a href="/castnmirror/">CastNMirror</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="mailto:support@lockifylabs.com">support@lockifylabs.com</a></li><li><a href="mailto:contact@lockifylabs.com">contact@lockifylabs.com</a></li></ul></div>
+    </div>
+    <div class="footer-base"><span>© <span data-year>2026</span> Lockify Labs</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  // The maths mission, in miniature: three easy sums stop the ringing. No sound on the page.
+  var demo = document.getElementById("demo");
+  var q = document.getElementById("demo-q");
+  var a = document.getElementById("demo-a");
+  var task = document.getElementById("demo-task");
+  var dots = demo.querySelectorAll(".demo-dots i");
+  var TOTAL = 3, solved = 0, answer = 0, typed = "";
+
+  function next() {
+    var x = 2 + Math.floor(Math.random() * 18), y = 2 + Math.floor(Math.random() * 18);
+    if (Math.random() < 0.4 && x !== y) { var hi = Math.max(x, y), lo = Math.min(x, y); q.textContent = hi + " − " + lo; answer = hi - lo; }
+    else { q.textContent = x + " + " + y; answer = x + y; }
+    typed = ""; a.textContent = ""; a.classList.remove("wrong");
+  }
+  function show() { dots.forEach(function (d, i) { d.classList.toggle("on", i < solved); }); }
+  function press(key) {
+    if (demo.classList.contains("done")) return;
+    if (key === "del") { typed = typed.slice(0, -1); }
+    else if (key === "ok") {
+      if (!typed) return;
+      if (parseInt(typed, 10) === answer) {
+        solved++; show();
+        if (solved >= TOTAL) { demo.classList.remove("ringing"); demo.classList.add("done"); document.getElementById("demo-again").focus(); return; }
+        task.textContent = (TOTAL - solved) + (TOTAL - solved === 1 ? " sum to go" : " sums to go");
+        next(); return;
+      }
+      a.classList.add("wrong"); task.textContent = "Not quite. Still ringing."; typed = "";
+      a.textContent = "?"; return;
+    }
+    else if (typed.length < 3) { typed += key; }
+    a.classList.remove("wrong"); a.textContent = typed;
+  }
+  document.getElementById("keys").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    press(b.getAttribute("data-key") || b.textContent.trim());
+  });
+  demo.addEventListener("keydown", function (e) {
+    if (/^[0-9]$/.test(e.key)) { press(e.key); e.preventDefault(); }
+    else if (e.key === "Backspace") { press("del"); e.preventDefault(); }
+    else if (e.key === "Enter" && e.target.closest("#keys")) { press("ok"); e.preventDefault(); }
+  });
+  document.getElementById("demo-again").addEventListener("click", function () {
+    solved = 0; show(); demo.classList.remove("done"); demo.classList.add("ringing");
+    task.textContent = "Solve 3 sums to stop the alarm"; next();
+  });
+  next();
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,7 @@
 {
   "contentVersion": 1,
   "updatesUrl": "https://lockifylabs.com/castnmirror/updates/",
+  "minVersionCode": 0,
   "updates": [
     {
       "id": "welcome",
