@@ -67,12 +67,15 @@
 .am-title { font-family: var(--font-display); font-weight: 750; color: var(--am-night); font-size: clamp(2rem, 4.2vw, 3.2rem);
   line-height: 1.05; letter-spacing: -0.025em; }
 .am-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: clamp(14px, 2vw, 22px); }
+/* Four missions in one row on wide screens, two by two on mid-size ones; the awake check spans the row below. */
+@media (min-width: 560px) { .am-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .am-cards { grid-template-columns: repeat(4, 1fr); } }
 .am-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
 .am-card h3 { font-family: var(--font-display); font-weight: 700; color: var(--am-night); font-size: 1.35rem; margin: 14px 0 8px; }
 .am-card p { color: var(--ink-2); }
 .am-icon { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: var(--am-peach); color: var(--am-coral); }
 .am-icon svg { width: 28px; height: 28px; }
-.am-card.awake { background: var(--am-dusk); border: 0; color: #fff; }
+.am-card.awake { background: var(--am-dusk); border: 0; color: #fff; grid-column: 1 / -1; }
 .am-card.awake h3 { color: #fff; }
 .am-card.awake p { color: rgba(255, 255, 255, 0.82); }
 .am-card.awake .am-icon { background: rgba(255, 255, 255, 0.14); color: var(--am-gold); }
