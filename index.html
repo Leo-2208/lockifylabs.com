@@ -127,12 +127,12 @@
                 <g class="shackle"><path d="M27 36.5V31.6a17.73 17.73 0 1 1 35 0v4.9" stroke="#49B195" stroke-width="6.2"/></g>
                 <rect x="13" y="31.6" width="63" height="47.5" rx="18.5" fill="#0c0e0d"/>
                 <path d="M24.1 34.6H64.9a8 8 0 0 1 8 8V64.1a12 12 0 0 1-12 12H28.1a12 12 0 0 1-12-12V42.6a8 8 0 0 1 8-8Z" stroke="#49B195" stroke-width="6.1"/>
-                <circle cx="44.5" cy="51.5" r="7.6" fill="#49B195"/>
-                <rect x="41" y="57" width="6.9" height="9.8" rx="3" fill="#49B195"/>
+                <g class="keyhole"><circle cx="44.5" cy="51.5" r="7.6" fill="#49B195"/>
+                <rect x="41" y="57" width="6.9" height="9.8" rx="3" fill="#49B195"/></g>
               </svg>
-              <div class="vault-file f1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></div>
-              <div class="vault-file f2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
-              <div class="vault-file f3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></svg></div>
+              <div class="vault-file f1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><div class="vault-pop"><span class="vp-kind">Photo</span><b class="vp-name">IMG_2041.jpg</b><span class="vp-cipher">9f3a c71e 04bd e8a2 51…</span><span class="vp-state"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Encrypted before it’s saved</span></div></div>
+              <div class="vault-file f2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><div class="vault-pop"><span class="vp-kind">Document</span><b class="vp-name">tax-return.pdf</b><span class="vp-cipher">2b8e 6f01 d94c 3a7f e0…</span><span class="vp-state"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Stays on this phone</span></div></div>
+              <div class="vault-file f3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></svg><div class="vault-pop"><span class="vp-kind">Video</span><b class="vp-name">birthday.mp4</b><span class="vp-cipher">c40d 1e9b 77a5 08f3 6c…</span><span class="vp-state"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Opens with your fingerprint</span></div></div>
             </div>
           </div>
           <div class="world-foot">
@@ -265,6 +265,20 @@
 
 <script src="/assets/js/site.js"></script>
 <script src="/assets/js/board.js"></script>
+<script>
+  (function () {
+    var files = document.querySelectorAll('.vault-file');
+    files.forEach(function (f) {
+      f.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = f.classList.contains('is-open');
+        files.forEach(function (o) { o.classList.remove('is-open'); });
+        if (!open) f.classList.add('is-open');
+      });
+    });
+    document.addEventListener('click', function () { files.forEach(function (o) { o.classList.remove('is-open'); }); });
+  })();
+</script>
 <script>
   (function () {
     var host = document.getElementById('home-board');

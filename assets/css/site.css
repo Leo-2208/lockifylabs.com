@@ -266,16 +266,55 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .vault-ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid rgba(61, 217, 164, 0.18); }
 .vault-ring.r2 { inset: 14%; border-color: rgba(61, 217, 164, 0.28); }
 .vault-ring.r3 { inset: 28%; border: 1px dashed rgba(61, 217, 164, 0.4); animation: spin 30s linear infinite; }
-.vault-lock { width: 38%; filter: drop-shadow(0 0 30px rgba(61, 217, 164, 0.35)); }
-.vault-lock .shackle { transition: transform 0.6s var(--ease); transform-origin: 62px 36px; }
-.world-lockify:hover .vault-lock .shackle { transform: translateY(-6px) rotate(14deg); }
-.vault-file {
-  position: absolute; width: 54px; height: 66px; border-radius: 10px;
-  background: var(--lockify-card); border: 1px solid rgba(61, 217, 164, 0.18);
-  display: grid; place-items: center; color: var(--lockify-teal);
-  animation: float 6s ease-in-out infinite;
+.vault-lock { width: 38%; overflow: visible; filter: drop-shadow(0 0 30px rgba(61, 217, 164, 0.35)); transition: filter 0.5s var(--ease); }
+/* Same motion as the getlockifyapp.com splash: the shackle pivots at its left base (27,31.6),
+   -38deg = open, 0deg = locked, with a springy snap both ways. */
+.vault-lock .shackle {
+  transform-box: view-box; transform-origin: 27px 31.6px;
+  transition: transform 0.6s cubic-bezier(0.22, 1.45, 0.45, 1);
 }
-.vault-file svg { width: 22px; height: 22px; }
+.world-lockify:hover .vault-lock { filter: drop-shadow(0 0 38px rgba(61, 217, 164, 0.55)); }
+.world-lockify:hover .vault-lock .shackle { transform: rotate(-38deg); }
+.vault-file {
+  position: absolute; z-index: 1; width: 54px; height: 66px; border-radius: 10px;
+  background: var(--lockify-card); border: 1px solid rgba(61, 217, 164, 0.18);
+  display: grid; place-items: center; color: var(--lockify-teal); cursor: default;
+  animation: float 6s ease-in-out infinite;
+  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease), background 0.3s var(--ease);
+}
+.vault-file > svg { width: 22px; height: 22px; transition: transform 0.3s var(--ease); }
+.vault-pop {
+  position: absolute; top: 50%; width: 196px; padding: 12px 14px; border-radius: 12px;
+  display: grid; gap: 4px; text-align: left; pointer-events: none;
+  background: rgba(17, 22, 20, 0.98); border: 1px solid rgba(61, 217, 164, 0.3);
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.7), 0 0 30px -10px rgba(61, 217, 164, 0.35);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.25s var(--ease), transform 0.35s var(--ease), visibility 0s 0.35s;
+}
+.vault-file.f1 .vault-pop { left: calc(100% + 12px); transform: translate(-8px, -50%) scale(0.96); transform-origin: left center; }
+.vault-file.f2 .vault-pop, .vault-file.f3 .vault-pop { right: calc(100% + 12px); transform: translate(8px, -50%) scale(0.96); transform-origin: right center; }
+.vp-kind { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lockify-muted); }
+.vp-name { font-size: 0.9rem; font-weight: 600; color: var(--lockify-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vp-cipher {
+  font-family: var(--font-mono); font-size: 0.7rem; white-space: nowrap; overflow: hidden;
+  background: linear-gradient(90deg, rgba(61, 217, 164, 0.35), var(--lockify-teal), rgba(61, 217, 164, 0.35)) 0 0 / 200% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.vp-state { display: flex; align-items: center; gap: 6px; margin-top: 4px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.07); font-size: 0.74rem; color: var(--lockify-teal); }
+.vp-state svg { width: 13px; height: 13px; flex: none; }
+@keyframes cipher { to { background-position: -200% 0; } }
+/* Open state: hover on mouse devices, tap (.is-open) on touch. */
+.vault-file.is-open { z-index: 3; animation-play-state: paused; border-color: rgba(61, 217, 164, 0.6); background: #18201c; box-shadow: 0 0 0 4px rgba(61, 217, 164, 0.08), 0 0 28px rgba(61, 217, 164, 0.25); }
+.vault-file.is-open > svg { transform: scale(1.12); }
+.vault-file.is-open .vault-pop { opacity: 1; visibility: visible; transform: translate(0, -50%) scale(1); transition: opacity 0.25s var(--ease), transform 0.35s var(--ease), visibility 0s; }
+.vault-file.is-open .vp-cipher { animation: cipher 1.6s linear infinite; }
+@media (hover: hover) {
+  .vault-file:hover { z-index: 3; animation-play-state: paused; border-color: rgba(61, 217, 164, 0.6); background: #18201c; box-shadow: 0 0 0 4px rgba(61, 217, 164, 0.08), 0 0 28px rgba(61, 217, 164, 0.25); }
+  .vault-file:hover > svg { transform: scale(1.12); }
+  .vault-file:hover .vault-pop { opacity: 1; visibility: visible; transform: translate(0, -50%) scale(1); transition: opacity 0.25s var(--ease), transform 0.35s var(--ease), visibility 0s; }
+  .vault-file:hover .vp-cipher { animation: cipher 1.6s linear infinite; }
+}
 .vault-file.f1 { left: -2%; top: 18%; }
 .vault-file.f2 { right: 0; top: 6%; animation-delay: -2s; }
 .vault-file.f3 { right: 4%; bottom: 8%; animation-delay: -4s; }
