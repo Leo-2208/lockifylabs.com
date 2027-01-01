@@ -1,19 +1,22 @@
-/* CastNMirror's look: royal blue to purple (its D17), on top of site.css, as Neon Mania's file does.
-   The same values as the app's Theme.kt and its viewer page. The code box comes first (its D15):
+/* CastNMirror's look: Night glow (its D26), the royal gradient as light, on top of site.css, as Neon Mania's file does.
+   The same values as the light side of the app's Theme.kt (Day, Ink, DayLink, Night) and its viewer page, and the
+   app's type face, Archivo (OFL, bundled in the app as res/font/archivo.ttf). The code box comes first (its D15):
    a TV opening this page wants only that. Readable from a sofa: big type, one field. */
 
 .cnm {
-  background: #F6F4FF;
-  --cnm-royal: #3B4FE0; --cnm-violet: #7C3AED; --cnm-indigo: #1E1B4B;
-  --cnm-lavender: #ECE8FF; --cnm-night: #120E36;
-  --card: #FFFFFF; --line: rgba(59, 79, 224, 0.14); --line-2: rgba(59, 79, 224, 0.3);
+  background: #F6F5FF;
+  --cnm-royal: #4B4FE0; --cnm-violet: #A855F7; --cnm-indigo: #14123A;
+  --cnm-lavender: #E6E4F5; --cnm-night: #0C0A26;
+  --card: #FFFFFF; --line: #E6E4F5; --line-2: rgba(75, 79, 224, 0.35);
+  --ink: #14123A; --ink-2: #615F80; --accent: #4B4FE0;
   --cnm-grad: linear-gradient(90deg, #4F6BFF, #A855F7);
+  --font-display: 'Archivo', 'Figtree', system-ui, sans-serif;
 }
-.cnm .nav { background: color-mix(in srgb, #F6F4FF 82%, transparent); }
+.cnm .nav { background: color-mix(in srgb, #F6F5FF 82%, transparent); }
 .cnm .nav-links .nav-cta { background: var(--cnm-grad); color: #fff; }
 .cnm .nav-links .nav-cta:hover { background: linear-gradient(90deg, var(--cnm-royal), var(--cnm-violet)); color: #fff; }
 .cnm .nav-links a:hover, .cnm .nav-links a[aria-current] { background: var(--cnm-lavender); }
-@media (max-width: 760px) { .cnm .nav-links { background: #F6F4FF; } }
+@media (max-width: 760px) { .cnm .nav-links { background: #F6F5FF; } }
 .cnm .footer { background: var(--cnm-night); }
 .cast { position: relative; isolation: isolate; }
 .cast::before { content: ''; position: absolute; inset: -40px 0 0; z-index: -1;

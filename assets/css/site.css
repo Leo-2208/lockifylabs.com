@@ -332,6 +332,62 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .world-neon .tag { background: rgba(255, 255, 255, 0.66); color: #1D3A5F; }
 .world-neon .arrow-link { color: #0E2440; }
 
+/* CastNMirror: Night glow's dark side (its D26; Theme.kt's Night, NightRow, NightLink, the royal gradient, Archivo).
+   castnmirror.css keeps the light side for its own pages. */
+.world-cnm { background: #0C0A26; color: #F2F1FF; }
+.world-cnm::before {
+  content: ''; position: absolute; z-index: -1; width: 560px; height: 560px; right: -180px; top: 140px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(140, 95, 255, 0.3), rgba(79, 107, 255, 0.12) 55%, transparent);
+}
+.world-cnm h3 { font-family: 'Archivo', var(--font-display); font-weight: 800; letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #8EA2FF, #C98BFF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.world-cnm .world-chip { background: rgba(183, 174, 255, 0.14); color: #B7AEFF; }
+.world-cnm p { color: #A9A6D6; }
+.world-cnm .tag { background: #17143D; color: #F2F1FF; border: 1px solid #26234F; }
+.world-cnm .arrow-link { color: #fff; background: linear-gradient(90deg, #4F6BFF, #A855F7); padding: 12px 20px; border-radius: 14px; box-shadow: 0 0 40px rgba(140, 95, 255, 0.3); }
+.cast-scene { width: min(470px, 100%); height: auto; overflow: visible; filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.55)); }
+.cast-scene text { font-family: var(--font-body); }
+.cast-url { font-size: 7.2px; fill: #A9A6D6; }
+.cast-live-text { font-size: 6px; font-weight: 600; letter-spacing: 0.08em; fill: #FFB3C4; }
+.cast-chip-text { font-size: 6.4px; font-weight: 600; fill: #F2F1FF; }
+.cast-code-label { font-family: var(--font-mono) !important; font-size: 7px; letter-spacing: 0.14em; fill: #615F80; }
+.cast-code { font-family: var(--font-mono) !important; font-size: 12px; letter-spacing: 0.06em; fill: #B7AEFF; }
+.cast-beam, .cast-beam-glow { fill: none; stroke-linecap: round; }
+.cast-beam { stroke: #B7AEFF; stroke-width: 2.4; stroke-dasharray: 2 7; animation: beam 1.1s linear infinite; }
+.cast-beam-glow { stroke: rgba(140, 95, 255, 0.35); stroke-width: 9; filter: blur(3px); }
+@keyframes beam { to { stroke-dashoffset: -18; } }
+/* Both bars move together: the phone and the TV show the same moment. */
+.cast-progress { transform-box: fill-box; transform-origin: left center; animation: progress 9s linear infinite; }
+@keyframes progress { from { transform: scaleX(0.08); } to { transform: scaleX(1); } }
+.cast-live { animation: live 1.6s ease-in-out infinite; }
+@keyframes live { 50% { opacity: 0.3; } }
+
+/* Alarmission: Dawn (its D11; Theme.kt's dawnColors and the ring screen's Sunrise decor, the clock in a light serif).
+   Buttons are rounded rectangles, as in the app. */
+.world-am { background: linear-gradient(180deg, #120F2E 0%, #1B1840 38%, #33215A 64%, #A8506A 88%, #FF9E6B 100%); color: #F6EFE6; }
+.world-am::before {
+  content: ''; position: absolute; z-index: -1; left: 50%; bottom: -260px; width: 620px; height: 520px; transform: translateX(-50%); border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 226, 176, 0.75), rgba(255, 179, 110, 0.35) 45%, transparent);
+}
+.world-am h3 { font-family: 'Noto Serif', Cambria, Georgia, serif; font-weight: 300; letter-spacing: -0.02em; }
+.world-am .world-chip { background: rgba(255, 173, 107, 0.16); color: #FFAD6B; }
+.world-am p { color: #B3A8C9; }
+.world-am .tag { background: rgba(46, 39, 96, 0.85); color: #F6EFE6; border: 1px solid #3E3570; }
+.world-am .arrow-link { color: #2A1636; background: #FFAD6B; padding: 12px 20px; border-radius: 14px; }
+.world-am .arrow-link:hover { background: #FFD3A8; }
+.ring-card { width: min(300px, 86%); text-align: center; padding: 22px 20px 20px; border-radius: 28px;
+  background: rgba(18, 15, 46, 0.55); border: 1px solid rgba(246, 239, 230, 0.12);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 30px 50px -28px rgba(5, 3, 20, 0.9); }
+.ring-time { font-family: 'Noto Serif', Cambria, Georgia, serif; font-weight: 300; font-size: 3.6rem; line-height: 1; letter-spacing: -0.02em; }
+.ring-label { color: #B3A8C9; font-size: 0.92rem; margin-top: 6px; }
+.ring-sum { margin: 16px 0 12px; padding: 12px; border-radius: 18px; background: rgba(46, 39, 96, 0.9); font-family: var(--font-mono); font-size: 1.6rem; }
+.ring-sum b { color: #FFE2B0; font-weight: 400; }
+.ring-dots { display: flex; justify-content: center; gap: 8px; }
+.ring-dots i { width: 9px; height: 9px; border-radius: 50%; background: rgba(246, 239, 230, 0.25); }
+.ring-dots i.on { background: #FFE2B0; }
+.ring-bell { width: 30px; height: 30px; margin: 0 auto 10px; color: #FFAD6B; transform-origin: 50% 10%; animation: ring-shake 0.9s ease-in-out infinite; }
+@keyframes ring-shake { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(14deg); } 20%, 40% { transform: rotate(-14deg); } }
+
 .frost {
   background: rgba(255, 255, 255, 0.5);
   border: 1.5px solid rgba(255, 255, 255, 0.8);

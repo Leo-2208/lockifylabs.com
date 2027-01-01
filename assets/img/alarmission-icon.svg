@@ -1,25 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- A placeholder until Alarmission has its own icon: an alarm clock in front of a rising sun. -->
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2A1F5C"/>
-      <stop offset="0.62" stop-color="#E0534A"/>
-      <stop offset="1" stop-color="#FFB547"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <circle cx="256" cy="470" r="150" fill="#FFD27A" opacity="0.55"/>
-  <g fill="#FFF6EE">
-    <path d="M118 176a62 62 0 0 1 96-58l-82 82a62 62 0 0 1-14-24z"/>
-    <path d="M394 176a62 62 0 0 0-96-58l82 82a62 62 0 0 0 14-24z"/>
-    <rect x="166" y="382" width="26" height="54" rx="13" transform="rotate(30 179 409)"/>
-    <rect x="320" y="382" width="26" height="54" rx="13" transform="rotate(-30 333 409)"/>
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Alarmission icon (its final store icon, 2026-12-31): a clock whose hands make a tick, on Dawn's sunrise.
+       Drawn by iconSvg() in Alarmission Resources/Marketing/Play listing en/source/store.html: edit there. -->
+    <clipPath id="around"><rect width="512" height="512" rx="112"/></clipPath>
+    <g clip-path="url(#around)">
+    <defs>
+      <linearGradient id="asky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1b1840"/><stop offset=".48" stop-color="#33215a"/><stop offset=".78" stop-color="#a8506a"/><stop offset="1" stop-color="#ff9e6b"/>
+      </linearGradient>
+      <radialGradient id="asun" cx="256" cy="560" r="330" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#ffe2b0"/><stop offset=".38" stop-color="#ffb36e" stop-opacity=".9"/><stop offset="1" stop-color="#ff8c5a" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="aface" cx="256" cy="250" r="140" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#2e2464"/><stop offset="1" stop-color="#1b1840"/>
+      </radialGradient>
+      <linearGradient id="ahand" x1="220.64466094067262" y1="240.64466094067262" x2="310.07624321090753" y2="201.57043651750485" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#ffd3a8"/><stop offset="1" stop-color="#ff9e6b"/>
+      </linearGradient>
+      <filter id="ashadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#120f2e" flood-opacity=".45"/></filter>
+    </defs>
+    <rect width="512" height="512" fill="url(#asky)"/>
+    <rect width="512" height="512" fill="url(#asun)"/>
+    <g filter="url(#ashadow)">
+      <path d="M -54 0 A 54 54 0 0 1 54 0 Z" transform="translate(162.2 164.2) rotate(-40)" fill="#f6efe6"/><path d="M -54 0 A 54 54 0 0 1 54 0 Z" transform="translate(349.8 164.2) rotate(40)" fill="#f6efe6"/><line x1="337.0" y1="372.5" x2="362.7" y2="403.2" stroke="#f6efe6" stroke-width="24" stroke-linecap="round"/><line x1="175.0" y1="372.5" x2="149.3" y2="403.2" stroke="#f6efe6" stroke-width="24" stroke-linecap="round"/>
+      <circle cx="256" cy="276" r="121" fill="url(#aface)" stroke="#f6efe6" stroke-width="26"/>
+    </g>
+    <circle cx="256.0" cy="186.0" r="7" fill="#f6efe6" opacity=".5"/><circle cx="346.0" cy="276.0" r="7" fill="#f6efe6" opacity=".5"/><circle cx="256.0" cy="366.0" r="7" fill="#f6efe6" opacity=".5"/><circle cx="166.0" cy="276.0" r="7" fill="#f6efe6" opacity=".5"/>
+    <polyline points="220.6,240.6 256,276 310.1,201.6" fill="none" stroke="url(#ahand)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <circle cx="256" cy="272" r="138" fill="#FFF6EE"/>
-  <circle cx="256" cy="272" r="112" fill="none" stroke="#2A1F5C" stroke-opacity="0.12" stroke-width="10"/>
-  <g stroke="#2A1F5C" stroke-width="22" stroke-linecap="round">
-    <path d="M256 272V196"/>
-    <path d="M256 272l-48 52"/>
-  </g>
-  <circle cx="256" cy="272" r="16" fill="#E0534A"/>
 </svg>

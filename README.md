@@ -4,7 +4,7 @@ The Lockify Labs studio site, served by GitHub Pages at https://lockifylabs.com 
 
 | Path | What |
 |---|---|
-| `/` | Studio home: both apps, studio, news, contact |
+| `/` | Studio home: all four apps (CastNMirror and Alarmission "Coming soon"), studio, news, contact |
 | `/neon-mania/` | Neon Mania page with a playable mini board |
 | `/neon-mania/privacy/` | Neon Mania privacy policy (the URL in the app and Play Console) |
 | `/neon-mania/updates/` | News page, rendered from `dev-updates.json` |

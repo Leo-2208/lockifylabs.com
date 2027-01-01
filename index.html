@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lockify Labs — Small apps, made with care</title>
-  <meta name="description" content="Lockify Labs is an independent studio making calm, private, clutter-free apps and games for Android: Lockify, the encrypted vault, and Neon Mania, a colour-mixing light puzzle.">
+  <meta name="description" content="Lockify Labs is an independent studio making calm, private, clutter-free apps and games for Android: Lockify, the encrypted vault, Neon Mania, a colour-mixing light puzzle, and soon CastNMirror, screen mirroring to any browser, and Alarmission, an alarm you can't sleep through.">
   <meta name="theme-color" content="#F6F3EC">
   <link rel="canonical" href="https://lockifylabs.com/">
   <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
   <link rel="icon" type="image/svg+xml" href="/assets/brand/lockify-labs-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono&family=Figtree:wght@400;500;600&family=Fredoka:wght@600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono&family=Noto+Serif:wght@300;400&family=Figtree:wght@400;500;600&family=Fredoka:wght@600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","@id":"https://lockifylabs.com/#org","name":"Lockify Labs","url":"https://lockifylabs.com/","logo":"https://lockifylabs.com/assets/brand/lockify-labs-logo.png","email":"contact@lockifylabs.com"}
@@ -47,7 +47,7 @@
       <div>
         <span class="eyebrow reveal">Independent studio · Android</span>
         <h1 class="display reveal d1">Small apps,<br>made with <span class="serif">care.</span></h1>
-        <p class="lede reveal d2">Lockify Labs makes calm, private, clutter-free apps and games. One keeps your files locked tight. The other bends light into colour. More are on the way.</p>
+        <p class="lede reveal d2">Lockify Labs makes calm, private, clutter-free apps and games. One keeps your files locked tight, one bends light into colour, and two more are on the way: your phone on the big screen, and an alarm you can't sleep through.</p>
         <div class="hero-actions reveal d3">
           <a class="btn btn-ink" href="#apps">Meet the apps
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
@@ -87,10 +87,14 @@
       <span>Lockify · your files, locked tight</span>
       <span>No accounts to make</span>
       <span>Built and tested by one developer</span>
+      <span>CastNMirror · your phone on any screen</span>
+      <span>Alarmission · the alarm you can't sleep through</span>
       <span>Neon Mania · 200 levels across ten skies</span>
       <span>Lockify · your files, locked tight</span>
       <span>No accounts to make</span>
       <span>Built and tested by one developer</span>
+      <span>CastNMirror · your phone on any screen</span>
+      <span>Alarmission · the alarm you can't sleep through</span>
     </div>
   </div>
 
@@ -99,8 +103,8 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow reveal">Our apps</span>
-        <h2 class="h2 reveal d1">Two apps, <span class="serif">two worlds.</span></h2>
-        <p class="lede reveal d2">Each app gets a world of its own. Lockify is quiet and dark, made for privacy. Neon Mania is bright and soft, made for unwinding.</p>
+        <h2 class="h2 reveal d1">Four apps, <span class="serif">four worlds.</span></h2>
+        <p class="lede reveal d2">Each app gets a world of its own. Lockify is quiet and dark, made for privacy. Neon Mania is bright and soft, made for unwinding. CastNMirror glows like a screen at night, and Alarmission wakes with the sunrise.</p>
       </div>
 
       <div class="worlds">
@@ -171,6 +175,115 @@
             </a>
           </div>
         </article>
+
+        <!-- CastNMirror -->
+        <article class="world world-cnm reveal">
+          <div class="world-top">
+            <img class="world-icon" src="/assets/img/castnmirror-icon.svg" alt="" width="64" height="64">
+            <span class="world-chip">Coming soon</span>
+          </div>
+          <h3>CastNMirror</h3>
+          <p>Shows your Android phone's screen and sound on any TV, PC or laptop with a web browser. Nothing to install on the big screen: open lockifylabs.com/castnmirror and type the code. 10 free minutes a day, then a short ad every 10 minutes.</p>
+          <div class="tags">
+            <span class="tag">Screen and sound</span>
+            <span class="tag">Any web browser</span>
+            <span class="tag">Same Wi-Fi</span>
+          </div>
+          <div class="world-stage" aria-hidden="true">
+            <!-- What the app does: the phone's own picture, live in a TV's web browser. Code format: ShortCode.grouped. -->
+            <svg class="cast-scene" viewBox="0 0 400 270" role="img" aria-label="A phone's screen mirrored live in a TV's web browser">
+              <defs>
+                <linearGradient id="cnm-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#231E6A"/><stop offset=".55" stop-color="#5B4BE0"/><stop offset="1" stop-color="#C98BFF"/></linearGradient>
+                <radialGradient id="cnm-sun"><stop offset="0" stop-color="#FFF4FB"/><stop offset=".6" stop-color="#F5C6FF"/><stop offset="1" stop-color="#E29BFF" stop-opacity="0"/></radialGradient>
+                <linearGradient id="cnm-royal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4F6BFF"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+                <linearGradient id="cnm-bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D1B4D"/><stop offset="1" stop-color="#0A0922"/></linearGradient>
+                <symbol id="cnm-picture" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice">
+                  <rect width="160" height="100" fill="url(#cnm-sky)"/>
+                  <g fill="#fff" opacity=".7"><circle cx="30" cy="16" r=".9"/><circle cx="58" cy="10" r=".7"/><circle cx="104" cy="14" r=".8"/><circle cx="132" cy="24" r=".7"/><circle cx="70" cy="28" r=".6"/></g>
+                  <circle cx="84" cy="56" r="24" fill="url(#cnm-sun)"/>
+                  <circle cx="84" cy="56" r="11" fill="#FFF4FB"/>
+                  <path d="M0 70C30 57 52 61 76 69s48-9 84-5v36H0Z" fill="#2E2790"/>
+                  <path d="M0 83c34-10 64-4 92 2s46-5 68-3v18H0Z" fill="#15124A"/>
+                </symbol>
+                <clipPath id="cnm-tv-clip"><rect x="134" y="26" width="250" height="152" rx="8"/></clipPath>
+                <clipPath id="cnm-phone-clip"><rect x="21" y="101" width="74" height="158" rx="10"/></clipPath>
+              </defs>
+
+              <!-- TV: a browser showing the phone -->
+              <rect x="126" y="18" width="266" height="168" rx="14" fill="url(#cnm-bezel)" stroke="rgba(183,174,255,.16)"/>
+              <g clip-path="url(#cnm-tv-clip)">
+                <use href="#cnm-picture" x="134" y="26" width="250" height="152"/>
+                <rect x="134" y="26" width="250" height="18" fill="#0C0A26" opacity=".82"/>
+                <g fill="#615F80"><circle cx="144" cy="35" r="2"/><circle cx="151" cy="35" r="2"/><circle cx="158" cy="35" r="2"/></g>
+                <rect x="168" y="30" width="106" height="10" rx="5" fill="rgba(255,255,255,.08)"/>
+                <text x="175" y="37.5" class="cast-url">lockifylabs.com/castnmirror</text>
+                <rect x="338" y="30" width="38" height="10" rx="5" fill="rgba(255,107,138,.2)"/>
+                <circle class="cast-live" cx="345.5" cy="35" r="2.2" fill="#FF6B8A"/>
+                <text x="351" y="37.3" class="cast-live-text">LIVE</text>
+                <rect x="146" y="168" width="226" height="3" rx="1.5" fill="rgba(255,255,255,.28)"/>
+                <rect class="cast-progress" x="146" y="168" width="226" height="3" rx="1.5" fill="#fff"/>
+              </g>
+              <rect x="246" y="186" width="26" height="11" fill="#14123A"/>
+              <rect x="222" y="196" width="74" height="5" rx="2.5" fill="#1D1B4D"/>
+
+              <!-- The signal, phone to TV -->
+              <path class="cast-beam-glow" d="M101 160C118 156 118 124 131 116"/>
+              <path class="cast-beam" d="M101 160C118 156 118 124 131 116"/>
+
+              <!-- Phone: the same picture, at the same moment -->
+              <rect x="16" y="96" width="84" height="168" rx="15" fill="#0A0922" stroke="rgba(183,174,255,.22)"/>
+              <g clip-path="url(#cnm-phone-clip)">
+                <use href="#cnm-picture" x="21" y="101" width="74" height="158"/>
+                <rect x="29" y="110" width="58" height="13" rx="6.5" fill="rgba(12,10,38,.72)"/>
+                <circle cx="37" cy="116.5" r="2.4" fill="url(#cnm-royal)"/>
+                <text x="42.5" y="119" class="cast-chip-text">Mirroring</text>
+                <rect x="29" y="248" width="58" height="3" rx="1.5" fill="rgba(255,255,255,.28)"/>
+                <rect class="cast-progress" x="29" y="248" width="58" height="3" rx="1.5" fill="#fff"/>
+              </g>
+              <circle cx="58" cy="104.5" r="1.6" fill="#26234F"/>
+
+              <!-- The code typed on the big screen -->
+              <rect x="8" y="58" width="128" height="26" rx="13" fill="#17143D" stroke="#26234F"/>
+              <text x="22" y="74.5" class="cast-code-label">CODE</text>
+              <text x="50" y="75" class="cast-code">0105 9771</text>
+            </svg>
+          </div>
+          <div class="world-foot">
+            <a class="arrow-link" href="/castnmirror/">Explore CastNMirror
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Alarmission -->
+        <article class="world world-am reveal d1">
+          <div class="world-top">
+            <img class="world-icon" src="/assets/img/alarmission-icon.svg" alt="" width="64" height="64">
+            <span class="world-chip">Coming soon</span>
+          </div>
+          <h3>Alarmission</h3>
+          <p>A loud alarm clock for heavy sleepers. To switch it off, you do a mission: a few sums, a pattern to repeat, a good shake or a barcode you picked at bedtime. All four are free for good.</p>
+          <div class="tags">
+            <span class="tag">Maths</span>
+            <span class="tag">Memory</span>
+            <span class="tag">Shake</span>
+            <span class="tag">Barcode</span>
+          </div>
+          <div class="world-stage" aria-hidden="true">
+            <div class="ring-card">
+              <svg class="ring-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+              <div class="ring-time">7:00</div>
+              <div class="ring-label">Solve 3 sums to stop it</div>
+              <div class="ring-sum">12 + 9 = <b>21</b></div>
+              <div class="ring-dots"><i class="on"></i><i class="on"></i><i></i></div>
+            </div>
+          </div>
+          <div class="world-foot">
+            <a class="arrow-link" href="/alarmission/">Explore Alarmission
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -219,6 +332,16 @@
       </div>
       <div class="news-list reveal">
         <article class="news-item">
+          <span class="date">Dec 2026</span>
+          <div><h3 class="h3">Coming soon: Alarmission</h3><p>A loud alarm clock for heavy sleepers, switched off by a mission. Four missions, free for good. Coming to Google Play.</p></div>
+          <span class="news-badge">Alarmission</span>
+        </article>
+        <article class="news-item">
+          <span class="date">Dec 2026</span>
+          <div><h3 class="h3">Coming soon: CastNMirror</h3><p>Your phone's screen and sound on any TV, PC or laptop with a web browser, with nothing to install on the big screen. Coming to Google Play.</p></div>
+          <span class="news-badge">CastNMirror</span>
+        </article>
+        <article class="news-item">
           <span class="date">Nov 2026</span>
           <div><h3 class="h3">Neon Mania is out now</h3><p>200 levels, ten skies and a soundtrack that changes with the light. Free on Google Play for Android 11 and newer.</p></div>
           <span class="news-badge">Neon Mania</span>
@@ -255,9 +378,9 @@
         <img src="/assets/brand/lockify-labs-logo-tight.svg" alt="Lockify Labs" width="125" height="34">
         <p>An independent studio making calm, private, clutter-free apps and games for Android.</p>
       </div>
-      <div><h4>Apps</h4><ul><li><a href="/neon-mania/">Neon Mania</a></li><li><a href="https://getlockifyapp.com" rel="noopener">Lockify</a></li></ul></div>
+      <div><h4>Apps</h4><ul><li><a href="/neon-mania/">Neon Mania</a></li><li><a href="https://getlockifyapp.com" rel="noopener">Lockify</a></li><li><a href="/castnmirror/">CastNMirror</a></li><li><a href="/alarmission/">Alarmission</a></li></ul></div>
       <div><h4>Studio</h4><ul><li><a href="/neon-mania/updates/">News</a></li><li><a href="/press/">Press kit</a></li><li><a href="mailto:contact@lockifylabs.com">Contact</a></li></ul></div>
-      <div><h4>Legal</h4><ul><li><a href="/privacy/">Privacy policies</a></li><li><a href="/neon-mania/privacy/">Neon Mania privacy</a></li><li><a href="https://getlockifyapp.com/privacy.html" rel="noopener">Lockify privacy</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/privacy/">Privacy policies</a></li><li><a href="/neon-mania/privacy/">Neon Mania privacy</a></li><li><a href="https://getlockifyapp.com/privacy.html" rel="noopener">Lockify privacy</a></li><li><a href="/castnmirror/privacy/">CastNMirror privacy</a></li><li><a href="/alarmission/privacy/">Alarmission privacy</a></li></ul></div>
     </div>
     <div class="footer-base"><span>© <span data-year>2026</span> Lockify Labs</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
   </div>

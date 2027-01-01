@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lockifylabs.com/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://lockifylabs.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://lockifylabs.com/neon-mania/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://lockifylabs.com/neon-mania/updates/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://lockifylabs.com/neon-mania/privacy/</loc><lastmod>2026-10-21</lastmod></url>
-  <url><loc>https://lockifylabs.com/privacy/</loc><lastmod>2026-10-21</lastmod></url>
-  <url><loc>https://lockifylabs.com/press/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://lockifylabs.com/castnmirror/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://lockifylabs.com/castnmirror/updates/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://lockifylabs.com/castnmirror/privacy/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lockifylabs.com/alarmission/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://lockifylabs.com/alarmission/updates/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lockifylabs.com/alarmission/privacy/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://lockifylabs.com/privacy/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lockifylabs.com/press/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
